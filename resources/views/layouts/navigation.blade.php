@@ -68,14 +68,18 @@
         {{-- Profil pengguna --}}
         <div class="sidebar-user">
 
-            <div class="user-avatar">
-                {{ strtoupper(substr(auth()->user()->name, 0, 1)) }}
-            </div>
+            <a href="{{ route('profile.edit') }}"
+               title="Edit Profil"
+               style="display: flex; align-items: center; gap: inherit; flex: 1; min-width: 0; text-decoration: none; color: inherit;">
+                <div class="user-avatar">
+                    {{ strtoupper(substr(auth()->user()->name, 0, 1)) }}
+                </div>
 
-            <div class="user-info">
-                <strong>{{ auth()->user()->name }}</strong>
-                <small>{{ ucfirst(auth()->user()->role) }}</small>
-            </div>
+                <div class="user-info">
+                    <strong>{{ auth()->user()->name }}</strong>
+                    <small>{{ ucfirst(auth()->user()->role) }}</small>
+                </div>
+            </a>
 
             {{-- Tombol Logout --}}
             <form method="POST" action="{{ route('logout') }}">
