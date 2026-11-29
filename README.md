@@ -31,7 +31,7 @@ Sebelum menjalankan aplikasi ini secara lokal, pastikan perangkat telah terpasan
 - PHP >= 8.3
 - Composer >= 2.10
 - Node.js & NPM
-- MySQL / MariaDB (XAMPP, Laragon, atau sejenisnya)
+- MySQL (XAMPP, Laragon, atau sejenisnya)
 - Git
 - Web Browser
 
@@ -60,7 +60,7 @@ Sebelum menjalankan aplikasi ini secara lokal, pastikan perangkat telah terpasan
 ## Akun Demo
 Berikut adalah akun khusus demonstrasi yang dapat digunakan untuk pengujian aplikasi:
 Admin: admin@gmail.com — Password: password123
-Petugas: petugas1@gmail.com — Password: password123
+Petugas: petugas@gmail.com — Password: password123
 
 ## Screenshot Aplikasi
 1. [Halaman Login](docs/screenshots/login.png)
